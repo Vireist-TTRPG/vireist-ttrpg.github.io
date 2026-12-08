@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+    <rect width="800" height="450" fill="#141b1e"/>
+    <path d="M0 112h800M0 225h800M0 337h800M200 0v450M400 0v450M600 0v450" stroke="#1f2c30"/>
+    <rect x="24" y="24" width="752" height="402" fill="none" stroke="#1f2c30"/>
+    <text x="400" y="130" text-anchor="middle" fill="#39d5bf" font-family="Consolas,Menlo,monospace" font-size="20" letter-spacing="6">VIREIST · МАТЕРИАЛЫ</text>
+    <text x="400" y="245" text-anchor="middle" fill="#ece7da" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="76" letter-spacing="6">IRREALITY</text>
+    <text x="400" y="305" text-anchor="middle" fill="#93a5a1" font-family="Consolas,Menlo,monospace" font-size="22" letter-spacing="5">ВИКИ ПРАВИЛ</text>
+    <text x="756" y="408" text-anchor="end" fill="#39d5bf" font-family="Consolas,Menlo,monospace" font-size="26">001</text>
+</svg>

@@ -2,44 +2,65 @@
   "config": {
     "nick": "VIREIST",
     "subtitle": "МАТЕРИАЛЫ",
-    "overline": "АРХИВ ПРОЕКТОВ",
-    "heroText": "Коллекция сайтов, инструментов и документации для настольных ролевых игр.",
+    "overline": "СИСТЕМЫ · ИНСТРУМЕНТЫ · СЕТТИНГИ",
+    "heroText": "Открытые правила, игровые инструменты и справочники сеттингов. Всё для игроков и мастеров до и за столом, без сюжетных спойлеров.",
+    "catalogNote": "Материалы можно читать, скачивать и использовать в своих играх. Лицензия каждого материала указана на его карточке.",
+    "licenseNote": "Тексты правил Irreality: CC BY 4.0, свободное использование с указанием авторства, в том числе коммерческое. Лицензии остальных материалов указаны на карточках и в репозиториях.",
     "themeKey": "vireist-theme"
   },
   "categories": [
     {
-      "id": "scp-foundation",
-      "title": "SCP Foundation",
-      "description": "Материалы по вселенной Фонда.",
+      "id": "rules",
+      "title": "Правила",
+      "description": "Вики и книги правил авторских систем.",
       "projects": [
         {
-          "id": "foundation-mail",
+          "id": "irreality-wiki",
           "num": "001",
-          "title": "Foundation Mail",
-          "type": "Сайт",
-          "description": "Интерактивная почтовая система для вселенной SCP.",
-          "tags": ["SCP Foundation", "Интерактив"],
-          "status": "active",
-          "url": "/foundation-mail",
-          "cover": "assets/covers/foundation-mail.png"
+          "title": "Irreality",
+          "type": "Вики",
+          "description": "Вики правил системы о людях под давлением: пул d10, успехи, Разница, треки Здоровья и Рассудка. PDF и DOCX книги приложены к релизам.",
+          "tags": ["Irreality", "d10"],
+          "status": "beta",
+          "version": "0.3.0-beta1",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ru",
+          "url": "/irreality/",
+          "cover": "assets/covers/irreality.svg",
+          "links": [
+            { "label": "Сайт", "url": "/irreality/" },
+            { "label": "Исходники", "url": "https://github.com/Vireist-TTRPG/irreality" },
+            { "label": "Скачать", "url": "https://github.com/Vireist-TTRPG/irreality/releases" }
+          ]
         }
       ]
     },
     {
-      "id": "isotope-tier",
-      "title": "Изотопный Ярус",
-      "description": "Материалы по авторскому, киберпанк сеттингу.",
+      "id": "tools",
+      "title": "Инструменты",
+      "description": "Калькуляторы и утилиты для игры.",
+      "projects": [
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Сеттинги",
+      "description": "Открытые справочники вселенных.",
       "projects": [
         {
-          "id": "eye-god-logs",
+          "id": "implants",
           "num": "002",
-          "title": "Eye God Logs",
-          "type": "Логи",
-          "description": "Журналы наблюдений и логи системы потребительного импланта 'Око Бога' серии И.",
-          "tags": ["Изотопный Ярус", "Научная фантастика"],
+          "title": "Implants",
+          "type": "Справочник",
+          "description": "Открытый каталог кибернетических имплантов сеттинга «Изотопный Ярус». Справочник для игроков и мастеров.",
+          "tags": ["Изотопный Ярус", "Киберпанк"],
           "status": "active",
-          "url": "eye-god-logs",
-          "cover": "assets/covers/eye-god-logs.png"
+          "url": "https://implants.vireist.ru",
+          "cover": "assets/covers/implants.svg",
+          "links": [
+            { "label": "Сайт", "url": "https://implants.vireist.ru" },
+            { "label": "Исходники", "url": "https://github.com/Vireist/Implants" }
+          ]
         }
       ]
     }
